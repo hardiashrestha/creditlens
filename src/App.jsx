@@ -13,6 +13,7 @@ import { DashboardLayout, DashboardHome, DashboardWatchlist, DashboardCompare, D
 import { DeveloperLayout, DeveloperHome, DeveloperListings, DeveloperInbox, DeveloperUpload } from './pages/Developer';
 import { AdminLayout, AdminHome, AdminApprovals, AdminListings, AdminScores, AdminMRV, AdminUsers, AdminSettings } from './pages/Admin';
 import { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -71,6 +72,7 @@ export default function App() {
       <BrowserRouter>
         <ScrollToTop />
         <AppLayout />
+        <Analytics />
       </BrowserRouter>
     </AuthProvider>
   );
